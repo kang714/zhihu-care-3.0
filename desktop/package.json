@@ -1,0 +1,32 @@
+{
+  "name": "zhihu-desktop",
+  "version": "2.0.0",
+  "description": "智护 · 桌面应用（Electron 壳，加载同一份前端代码）",
+  "main": "main.js",
+  "author": "智护",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.zhihu.smartguard",
+    "productName": "智护",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "preload.js", "package.json"],
+    "extraResources": [
+      { "from": "../frontend", "to": "frontend", "filter": ["**/*"] }
+    ],
+    "win": { "target": ["nsis"] },
+    "mac": { "target": ["dmg"] },
+    "linux": { "target": ["AppImage"] },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}

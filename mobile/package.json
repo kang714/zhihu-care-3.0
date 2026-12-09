@@ -1,0 +1,22 @@
+{
+  "name": "zhihu-mobile",
+  "version": "2.0.0",
+  "description": "智护 · 移动 App（Capacitor 壳，包裹同一份前端代码 → Android / iOS）",
+  "author": "智护",
+  "license": "MIT",
+  "scripts": {
+    "sync": "npx cap sync",
+    "add:android": "npx cap add android",
+    "add:ios": "npx cap add ios",
+    "open:android": "npx cap open android",
+    "open:ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/ios": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
